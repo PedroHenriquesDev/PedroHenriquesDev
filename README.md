@@ -5,8 +5,8 @@
 ✉️ Contact: [pedro.henriques.slv19@gmail.com](mailto:pedro.henriques.slv19@gmail.com)<br/>
 🔗 LinkedIn: [Pedro Henriques Silva](https://www.linkedin.com/in/pedro-henriques-silva-541a0a219/) 
 
-# 💻 Tech Stack:
-[![My skills](https://skillicons.dev/icons?i=js,html,css,figma,java,c,python,mysql)](https://skillicons.dev) 
+# Front-End:
+[![My skills](https://skillicons.dev/icons?i=js,html,css,React)](https://skillicons.dev) 
 
 ---
 [![](https://visitcount.itsvg.in/api?id=PedroHenriquesDev&icon=0&color=0)](https://visitcount.itsvg.in)
