@@ -6,7 +6,7 @@
 🔗 LinkedIn: [Pedro Henriques Silva](https://www.linkedin.com/in/pedro-henriques-silva-541a0a219/) 
 
 # Front-End:
-[![My skills](https://skillicons.dev/icons?i=js,html,css,React)](https://skillicons.dev) 
+[![My skills](https://skillicons.dev/icons?i=js,html,css,react)](https://skillicons.dev) 
 
 ---
 [![](https://visitcount.itsvg.in/api?id=PedroHenriquesDev&icon=0&color=0)](https://visitcount.itsvg.in)
