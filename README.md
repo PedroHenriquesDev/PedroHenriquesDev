@@ -5,7 +5,7 @@
 ✉️ Contact: [pedro.henriques.slv19@gmail.com](mailto:pedro.henriques.slv19@gmail.com)<br/>
 🔗 LinkedIn: [Pedro Henriques Silva](https://www.linkedin.com/in/pedro-henriques-silva-541a0a219/) 
 
-# Front-End:
+### Front-End:
 [![My skills](https://skillicons.dev/icons?i=js,html,css,react)](https://skillicons.dev) 
 
 ---
